@@ -1,8 +1,8 @@
 class Roost < Formula
   desc "Non-custodial CLI for concentrated-liquidity positions on multiple DEXes"
   homepage "https://github.com/sanyu/roost-cli"
-  url "https://github.com/sanyu/roost-cli/releases/download/v4.3.0/roost-darwin-arm64"
-  sha256 "7e0a44301c5222beb42d8efd10a9a1f55dc893f446b708346ee7e3614c04e33a"
+  url "https://github.com/sanyu/roost-cli/releases/download/v4.3.1/roost-darwin-arm64"
+  sha256 "45b5866ede21055d9f0b36ef7e1da59e37c2b13dc50bc7f581279f95311aa57b"
 
   depends_on arch: :arm64
   depends_on :macos
